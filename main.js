@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import messagebox
 from datetime import datetime
 
-class KeyLoggerApp:
+class LoggerApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Input Logger (In-App Only)")
@@ -46,7 +46,7 @@ class KeyLoggerApp:
 
 if __name__ == "__main__":
     root = tk.Tk()
-    app = KeyLoggerApp(root)
+    app = LoggerApp(root)
     root.mainloop()
 
 #
