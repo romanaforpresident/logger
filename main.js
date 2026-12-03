@@ -13,7 +13,7 @@ class KeyLoggerApp:
         self.text = tk.Text(root, width=60, height=20)
         self.text.pack(padx=10, pady=10)
 
-        self.status = tk.Label(root, text="Focused: logging enabled")
+        self.status = tk.Label(root, text="Focused: logging enabled") 
         self.status.pack(pady=(0, 10))
 
         # Bind key events to this window
@@ -48,3 +48,5 @@ if __name__ == "__main__":
     root = tk.Tk()
     app = KeyLoggerApp(root)
     root.mainloop()
+
+#
